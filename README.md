@@ -35,14 +35,14 @@ This system helps pharmacy owners efficiently manage medicines, suppliers, custo
 ---
 
 ## 📂 Project Structure
-Download Repository
-add repository in folder c:\xammp\htdocs
-create a database name pharmacy in [localhost://myphpadmin](http://localhost/phpmyadmin
+- Download Repository
+- add repository in folder c:\xammp\htdocs
+- create a database name pharmacy in [localhost://myphpadmin](http://localhost/phpmyadmin
 )
-upload the sql file 
-Username: admin
-Password: admin123
-if password and username didn't work register new user
+- upload the sql file 
+- Username: admin
+- Password: admin123
+- if password and username didn't work register new user
 
 
 
